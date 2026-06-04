@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Gift For Crisha 💜</title>
+
+    <link rel="stylesheet" href="Crisha.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <audio id="music" loop>
+        <source src="Tahanan.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="background-hearts"></div>
+
+    <div class="container">
+
+        <h2 class="top-text">
+            A Special Letter For Crisha 💜
+        </h2>
+
+        <p class="instruction">
+            Click the envelope to open your letter
+        </p>
+
+        <div class="envelope" id="envelope" onclick="openLetter()">
+
+            <div class="back"></div>
+
+            <div class="letter-preview">
+                💌
+            </div>
+
+            <div class="flap"></div>
+
+        </div>
+
+        <div class="letter-card" id="letterCard">
+
+            <h1>Hi, Crisha 💜</h1>
+
+            <p class="subtitle">
+                This page was made just for you.
+            </p>
+
+            <div class="divider"></div>
+
+            <div class="letter-content">
+                <p id="typewriter"></p>
+            </div>
+
+            <button class="music-btn" onclick="playMusic()">
+                🎵 Play Your Song
+            </button>
+
+            <button class="secret-btn" onclick="showSecret()">
+                💌 Open When You're Sad
+            </button>
+
+            <div id="secret">
+
+                <p>
+                    You don't have to be the smartest person in the room, the strongest person in the group, or the one who always has everything together.
+
+                    <br><br>
+
+                    It's easy to look at other people's lives and feel like you're falling behind, but everyone is moving at their own pace. The things you're working toward, the challenges you're facing, and the progress you're making are uniquely yours.
+
+                    <br><br>
+
+                    Some flowers bloom early, some bloom late, but that doesn't make either one less beautiful.
+
+                    <br><br>
+
+                    So don't measure your worth based on where other people are. Measure it by how much you've learned, how much you've grown, and how many times you've chosen to keep going even when things weren't easy.
+
+                    <br><br>
+
+                    You don't need to prove anything to anyone. Just keep being yourself, keep learning, and keep moving forward at your own pace.
+
+                    <br><br>
+
+                    The right people will appreciate you for who you are, not for how perfect you seem.
+
+                    <br><br>
+
+                    Take care of yourself, and don't forget to give yourself the same kindness you give to others.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="Crisha.js"></script>
+
+</body>
+</html>
